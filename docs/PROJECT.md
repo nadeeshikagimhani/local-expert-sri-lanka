@@ -1,18 +1,18 @@
-1. Project Name :
+## Project Name :
 Local Expert Sri Lanka
 
 
-2. What problem does it solve?
+## What problem does it solve?
 Tourists struggle to find trustworthy local guides and authentic travel experiences in Sri Lanka.
 
 
-3. Who are the users?
+## Who are the users?
 Tourist
 Tour Guide
 Admin
 
 
-4. What can each user do?
+## What can each user do?
 
 Tourist :
 Browse tours
@@ -28,7 +28,7 @@ Admin :
 Manage everything
 
 
-5. What pages do we need?
+## What pages do we need?
 
 Home
 Tours
@@ -41,7 +41,7 @@ Dashboard
 Profile - Reviews and check saved tours
 
 
-6. What information belongs to a Tour?
+## What information belongs to a Tour?
 
 Title
 Duration
@@ -52,7 +52,7 @@ Guide (Tour Company/agency)
 
 
 
-7. What information belongs to a User?
+## What information belongs to a User?
 
 Name
 Email
